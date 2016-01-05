@@ -4,7 +4,10 @@ https://moodle.org/plugins/mod_qpractice
 The documentation can be found at
 https://docs.moodle.org/30/en/Question_practice_module
 
-The code on this site represents an update to work with Moodle 2.7 to 3.0 done by Marcus Green. I have created a new icon which is more in line with the icons used by other modules. 
+The code on this site represents an update to work with Moodle 2.7 to 3.0 done by Marcus Green. 
+I was inspired to do this by a post from maintainer Tim Hunt https://moodle.org/mod/forum/discuss.php?d=323583#p1299642
+
+I have created a new icon which is more in line with the icons used by other modules. 
 
 ![New Qpractice Icon](/marcusgreen/moodle-mod_qpractice/blob/master/pix/icon.gif)
 
