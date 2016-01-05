@@ -1,6 +1,8 @@
 This plugin was originally developed as part of the the Google Summer of Code 2013 (GSOC), by Jayesh Anandani
 
 https://moodle.org/plugins/mod_qpractice
+The documentation can be found at
+https://docs.moodle.org/30/en/Question_practice_module
 
 The code on this site represents an update to work with Moodle 2.7 to 3.0 done by Marcus Green. I have created a new icon which is more in line with the icons used by other modules. 
 
