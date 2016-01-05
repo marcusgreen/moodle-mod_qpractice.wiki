@@ -1,3 +1,4 @@
+# Moodle QPractice Module
 This plugin was originally developed as part of the the Google Summer of Code 2013 (GSOC), by Jayesh Anandani
 
 https://moodle.org/plugins/mod_qpractice
