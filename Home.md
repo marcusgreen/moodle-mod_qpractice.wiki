@@ -6,4 +6,4 @@ The code on this site represents an update to work with Moodle 2.7 to 3.0 done b
 
 ![New Qpractice Icon](/marcusgreen/moodle-mod_qpractice/blob/master/pix/icon.gif)
 
-I have tested the code with an iPad and Android tablet and phone and addressed some minor bugs.
+I have tested the code with an iPad and Android tablet and phone and also addressed some minor bugs. Most of the testing/development was done with Moodle 3.0. It appears to work with PHP7 and Moodle 3.01.
