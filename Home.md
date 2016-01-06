@@ -9,6 +9,9 @@ https://docs.moodle.org/30/en/Question_practice_module
 The code on this site represents an update to work with Moodle 2.7 to 3.0 done by Marcus Green. Logging was converted to using the Moodle 2.7 events system.
 I was inspired to do this by a post from quiz  maintainer Tim Hunt https://moodle.org/mod/forum/discuss.php?d=323583#p1299642
 
+The source is here
+https://github.com/marcusgreen/moodle-mod_qpractice
+
 I believe QPractice is important as it shows how the quiz engine and question types can be used outside the context of the quiz module.The quiz engine is probably the most powerful and flexible software of its type in existence at the moment.
 
 I have created a new icon which is more in line with the icons used by other modules. 
