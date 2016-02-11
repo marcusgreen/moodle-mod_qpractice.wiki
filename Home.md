@@ -12,7 +12,7 @@ I was inspired to do this by a post from quiz  maintainer Tim Hunt https://moodl
 The source is here
 https://github.com/marcusgreen/moodle-mod_qpractice
 
-I believe QPractice is important as it shows how the quiz engine and question types can be used outside the context of the quiz module.The quiz engine is probably the most powerful and flexible software of its type in existence at the moment.
+I believe Question Practice is important as it shows how the quiz engine and question types can be used outside the context of the quiz module.The quiz engine is probably the most powerful and flexible software of its type in existence at the moment.
 
 I have created a new icon which is more in line with the icons used by other modules. 
 
