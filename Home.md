@@ -18,7 +18,7 @@ I have created a new icon which is more in line with the icons used by other mod
 
 ![New Qpractice Icon](/marcusgreen/moodle-mod_qpractice/blob/master/pix/icon.gif)
 
-I have tested the code with an iPad and Android tablet and phone and also addressed some minor bugs. Most of the testing/development was done with Moodle 3.0. It appears to work with PHP7 and Moodle 3.1. There is a demonstration site at 
+I have tested the code with an iPad and Android tablet and phone, and also addressed some minor bugs. Most of the testing/development was done with Moodle 3.0. It appears to work with PHP7 and Moodle 3.1. There is a demonstration site at 
 http://www.questiontype.co.uk/mdl showing it working with a bank of around 80 questions including all core question types and the 3rd party Gapfill and Ordering question types.
 
 It would be nice to show grades by category and this plugin might contain some ideas/code that could contribute to that.
