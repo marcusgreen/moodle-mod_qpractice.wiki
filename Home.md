@@ -24,3 +24,4 @@ http://www.questiontype.co.uk/mdl showing it working with a bank of around 80 qu
 It would be nice to show grades by category and this plugin might contain some ideas/code that could contribute to that.
 https://github.com/jamiepratt/moodle-mod_quiz_accessrule_gradebycategory
 
+There has been a longstanding desire to incorporate standard question types into the lesson module and this plugin might offer some ideas on doing that.
