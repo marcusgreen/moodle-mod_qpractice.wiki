@@ -3,3 +3,6 @@ Currently the behat tests simply creates an instance on a course. For further te
 https://github.com/moodle/moodle/tree/master/mod/quiz/tests/behat
 or from the fitures and import code for the gapfill question type here
 https://github.com/marcusgreen/moodle-qtype_gapfill/tree/master/tests
+
+## To Do
+A warning where there are no questions available
