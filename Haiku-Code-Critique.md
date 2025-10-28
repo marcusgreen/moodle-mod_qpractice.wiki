@@ -1,7 +1,7 @@
 I started the Anthropic claude command line application and gave it the prompt
 
 `
-read /var/www/html/momopda 
+read /var/www/html/momopda and the linked files
 `
 
 Which is code taken from 
