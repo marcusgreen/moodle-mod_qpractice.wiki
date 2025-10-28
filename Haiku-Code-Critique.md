@@ -2,6 +2,7 @@ I strarted the Anthropic claude command line application and gave it the prompt
 
 
 read /var/www/html/momopdia 
+
 Which is code taken from 
 
 https://github.com/wilenius/momopda
