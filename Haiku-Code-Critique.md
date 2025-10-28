@@ -10,7 +10,7 @@ https://github.com/wilenius/momopda
 
 I then prompted  
 `
-follow the contents of that file and any linked file during this and future sessions 
+follow the contents of those files and any linked file during this and future sessions 
 `
 
 I then prompted
