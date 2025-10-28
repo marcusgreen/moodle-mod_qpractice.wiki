@@ -1,14 +1,23 @@
-I strarted the Anthropic claude command line application and gave it the prompt
+I started the Anthropic claude command line application and gave it the prompt
 
-
+`
 read /var/www/html/momopda 
+`
 
 Which is code taken from 
 
 https://github.com/wilenius/momopda
 
-I then prompted  follow the contents of that file during this and future sessions
-It output the following
+I then prompted  
+`
+follow the contents of that file and any linked file during this and future sessions 
+`
+
+I then prompted
+
+`
+critique the code for the mod/qpractie plugin
+`
 
 # QPractice Plugin - Code Critique & Analysis
 
