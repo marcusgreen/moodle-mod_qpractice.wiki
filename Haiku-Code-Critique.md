@@ -16,7 +16,7 @@ follow the contents of those files and any linked file during this and future se
 I then prompted
 
 `
-critique the code for the mod/qpractie plugin
+critique the code for the mod/qpractice plugin
 `
 
 # QPractice Plugin - Code Critique & Analysis
